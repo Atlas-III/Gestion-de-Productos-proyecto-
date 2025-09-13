@@ -1,0 +1,206 @@
+/* ====== Estilos globales ====== */
+body {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  background: linear-gradient(135deg, #f0f4ff, #d9e4ff);
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.logo {
+  width: 200px;          /* tamaño ajustable */
+  height: auto;
+  margin-bottom: 10px;
+  border-radius: 50%;    /* opcional: círculo */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2); /* sombra suave */
+}
+
+/* Contenedor principal */
+#root {
+  width: 100%;
+  max-width: 800px;
+  padding: 30px;
+}
+
+/* Título principal */
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #2c3e50;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+/* ====== Formulario ====== */
+form {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  padding: 20px;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+form input {
+  margin: 8px 0;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: 0.2s;
+}
+
+form input:focus {
+  border-color: #3e0bac;
+  outline: none;
+  box-shadow: 0px 0px 5px rgba(0, 123, 255, 0.4);
+}
+
+/* Botón de agregar productos */
+form button {
+  margin-top: 12px;
+  padding: 12px;
+  background: #5d1ae4;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #4108bb;
+}
+
+/* ====== Lista de productos ====== */
+ul {
+  list-style: none;
+  padding-left: 100px;
+  margin-left: 100px;
+  max-width: 400px;
+}
+
+/* Tarjeta de producto */
+li {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  margin: 10px 0;
+  padding: 15px 20px;
+  border-radius: 10px;
+  box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.08);
+  transition: 0.2s;
+}
+
+li img{
+  display: block;
+  margin: 0 auto;
+}
+
+li:hover {
+  transform: scale(1.02);
+}
+
+/* Texto del producto */
+li span {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 1rem;
+  color: #34495e;
+}
+
+.imagen-producto {
+  text-align: center;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* Botón eliminar */
+li button {
+  background: #e74c3c;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 0.9rem;
+  font-weight: bold;
+  padding: 8px 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+li button:hover {
+  background: #c0392b;
+}
+
+.form-producto {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Ocultar input file */
+input[type="file"] {
+  display: none;
+}
+
+/* Botón subir archivo */
+.custom-file-upload {
+  display: inline-block;
+  padding: 12px 20px;
+  cursor: pointer;
+  background-color: #5d1ae4;
+  color: #fff;
+  text-align: center;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.custom-file-upload:hover {
+  background-color: #4108bb;
+  transform: translateY(-2px);
+}
+
+/* Vista previa */
+.preview-container {
+  text-align: center;
+}
+.preview-container img {
+  margin-top: 10px;
+  max-width: 250px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Inputs */
+.form-producto input[type="text"],
+.form-producto input[type="number"] {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.form-producto input:focus {
+  border-color: #4a3de2;
+  box-shadow: 0px 0px 5px rgba(74, 61, 226, 0.5);
+}
+
+
